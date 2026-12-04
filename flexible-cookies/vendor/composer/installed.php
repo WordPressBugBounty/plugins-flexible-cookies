@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'wpdesk/flexible-cookies',
-        'pretty_version' => '1.2.8',
-        'version' => '1.2.8.0',
-        'reference' => '281c341f6037e4869cf311a97d7313a9a2ab3117',
+        'pretty_version' => '1.2.9',
+        'version' => '1.2.9.0',
+        'reference' => 'a427bd1b5ab53085d9bb2a31ba7dfb7dcfbbded0',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -29,9 +29,9 @@
             'dev_requirement' => false,
         ),
         'wpdesk/flexible-cookies' => array(
-            'pretty_version' => '1.2.8',
-            'version' => '1.2.8.0',
-            'reference' => '281c341f6037e4869cf311a97d7313a9a2ab3117',
+            'pretty_version' => '1.2.9',
+            'version' => '1.2.9.0',
+            'reference' => 'a427bd1b5ab53085d9bb2a31ba7dfb7dcfbbded0',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

@@ -7,6 +7,7 @@ namespace WPDesk\FlexibleCookies;
 
 use FlexibleCookiesVendor\WPDesk\Dashboard\DashboardWidget;
 use FlexibleCookiesVendor\WPDesk\Forms\Resolver\DefaultFormFieldResolver;
+use FlexibleCookiesVendor\WPDesk\Notice\AjaxHandler;
 use FlexibleCookiesVendor\WPDesk\PluginBuilder\Plugin\AbstractPlugin;
 use FlexibleCookiesVendor\WPDesk\PluginBuilder\Plugin\HookableCollection;
 use FlexibleCookiesVendor\WPDesk\PluginBuilder\Plugin\HookableParent;
@@ -27,6 +28,7 @@ use WPDesk\FlexibleCookies\Google\GoogleIntegration;
 use WPDesk\FlexibleCookies\Helpers\CSVReader;
 use WPDesk\FlexibleCookies\Helpers\PathHelper;
 use WPDesk\FlexibleCookies\Scanner\Scanner;
+use WPDesk\FlexibleCookies\Settings\CommerceLegalNotice;
 use WPDesk\FlexibleCookies\Settings\Settings;
 use WPDesk\FlexibleCookies\Settings\SettingsPage;
 use WPDesk\FlexibleCookies\UI\UI;
@@ -109,6 +111,11 @@ class Plugin extends AbstractPlugin implements LoggerAwareInterface, HookableCol
 
 	public function hooks(): void {
 		parent::hooks();
+
+		if ( is_admin() ) {
+			( new AjaxHandler( $this->get_plugin_url() . 'vendor_prefixed/wpdesk/wp-notice/assets/' ) )->hooks();
+			add_action( 'current_screen', [ new CommerceLegalNotice(), 'register' ] );
+		}
 
 		$banner_enabled = (bool) apply_filters( 'flexible_cookies_option_banner_enabled', $this->settings->get_boolean( 'banner_enabled' ) );
 		$gcm_enabled    = (bool) apply_filters( 'flexible_cookies_option_gcm_enabled', $this->settings->get_boolean( 'gcm_enabled' ) );

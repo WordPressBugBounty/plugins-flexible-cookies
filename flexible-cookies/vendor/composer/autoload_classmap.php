@@ -239,6 +239,7 @@ return array(
     'WPDesk\\FlexibleCookies\\Helpers\\StringToArrayConverter' => $baseDir . '/src/Helpers/StringToArrayConverter.php',
     'WPDesk\\FlexibleCookies\\Plugin' => $baseDir . '/src/Plugin.php',
     'WPDesk\\FlexibleCookies\\Scanner\\Scanner' => $baseDir . '/src/Scanner/Scanner.php',
+    'WPDesk\\FlexibleCookies\\Settings\\CommerceLegalNotice' => $baseDir . '/src/Settings/CommerceLegalNotice.php',
     'WPDesk\\FlexibleCookies\\Settings\\Fields\\ColorPickerField' => $baseDir . '/src/Settings/Fields/ColorPickerField.php',
     'WPDesk\\FlexibleCookies\\Settings\\Fields\\CompoundField' => $baseDir . '/src/Settings/Fields/CompoundField.php',
     'WPDesk\\FlexibleCookies\\Settings\\Fields\\CustomCSSField' => $baseDir . '/src/Settings/Fields/CustomCSSField.php',

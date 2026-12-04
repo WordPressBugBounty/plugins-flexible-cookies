@@ -272,6 +272,7 @@ class ComposerStaticInitFlexibleCookies
         'WPDesk\\FlexibleCookies\\Helpers\\StringToArrayConverter' => __DIR__ . '/../..' . '/src/Helpers/StringToArrayConverter.php',
         'WPDesk\\FlexibleCookies\\Plugin' => __DIR__ . '/../..' . '/src/Plugin.php',
         'WPDesk\\FlexibleCookies\\Scanner\\Scanner' => __DIR__ . '/../..' . '/src/Scanner/Scanner.php',
+        'WPDesk\\FlexibleCookies\\Settings\\CommerceLegalNotice' => __DIR__ . '/../..' . '/src/Settings/CommerceLegalNotice.php',
         'WPDesk\\FlexibleCookies\\Settings\\Fields\\ColorPickerField' => __DIR__ . '/../..' . '/src/Settings/Fields/ColorPickerField.php',
         'WPDesk\\FlexibleCookies\\Settings\\Fields\\CompoundField' => __DIR__ . '/../..' . '/src/Settings/Fields/CompoundField.php',
         'WPDesk\\FlexibleCookies\\Settings\\Fields\\CustomCSSField' => __DIR__ . '/../..' . '/src/Settings/Fields/CustomCSSField.php',

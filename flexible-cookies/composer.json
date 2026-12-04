@@ -85,6 +85,6 @@
 			"url": "https://gitlab.wpdesk.dev/api/v4/group/wpdesk/-/packages/composer/"
 		}
 	},
-	"version": "1.2.8",
+	"version": "1.2.9",
 	"type": "wordpress-plugin"
 }

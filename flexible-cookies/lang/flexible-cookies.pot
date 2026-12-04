@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Flexible Cookies 1.2.8\n"
+"Project-Id-Version: Flexible Cookies 1.2.9\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/flexible-cookies\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-05-20T06:52:17+00:00\n"
+"POT-Creation-Date: 2026-12-03T10:59:01+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: flexible-cookies\n"
@@ -97,18 +97,30 @@ msgstr ""
 msgid "Performance cookies are used to understand and analyze the key performance indexes of the website which helps in delivering a better user experience for the visitors."
 msgstr ""
 
-#: src/Plugin.php:181
+#: src/Plugin.php:188
 #: vendor_prefixed/wpdesk/wp-builder/src/Plugin/AbstractPlugin.php:188
 msgid "Settings"
 msgstr ""
 
-#: src/Plugin.php:182
+#: src/Plugin.php:189
 msgid "https://wpdesk.net/sk/flexible-cookies-docs-en/"
 msgstr ""
 
-#: src/Plugin.php:182
+#: src/Plugin.php:189
 #: vendor_prefixed/wpdesk/wp-builder/src/Plugin/AbstractPlugin.php:184
 msgid "Docs"
+msgstr ""
+
+#: src/Settings/CommerceLegalNotice.php:21
+msgid "A cookie banner isn’t everything—keep your Privacy Policy compliant too"
+msgstr ""
+
+#: src/Settings/CommerceLegalNotice.php:22
+msgid "Cookie consent covers part of GDPR, but you also need valid legal docs. Try Commerce Legal—a free WooCommerce plugin with lawyer-drafted Privacy Policies and Store Terms, updated automatically."
+msgstr ""
+
+#: src/Settings/CommerceLegalNotice.php:24
+msgid "Learn more about Commerce Legal →"
 msgstr ""
 
 #: src/Settings/SettingsPage.php:104
