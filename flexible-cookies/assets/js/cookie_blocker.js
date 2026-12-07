@@ -43,7 +43,7 @@ class FlexibleCookiesBlocker {
         flexibleCookiesBlocker.savePreferences(categories.join(','));
         flexibleCookiesFunctions.setCookie(plugin_cookies['accepted_all_cookies'], expire_time, {'max-age':expire_time, 'path':cookie_path });
 		if( typeof flexibleCookiesGTMConsentUpdater !== 'undefined' && flexibleCookiesGTMConsentUpdater !== null ){
-			flexibleCookiesGTMConsentUpdater.grantAll();
+			flexibleCookiesGTMConsentUpdater.grantAcceptedCategories( categories );
 		}
     }
 
