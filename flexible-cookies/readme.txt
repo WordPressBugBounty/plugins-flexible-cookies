@@ -2,8 +2,8 @@
 Contributors: wpdesk, dyszczo
 Tags: woocommerce, cookies, cookie scanner, cookie banner, cookie compliance
 Requires at least: 6.5
-Tested up to: 7.1
-Stable tag: 1.2.11
+Tested up to: 7.2
+Stable tag: 1.2.12
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -93,6 +93,9 @@ After the plugin activation, you may go to *Settings &rarr; Flexible Cookies &ra
 3. Go to Flexible Cookies → Settings in your WordPress dashboard and start first configuration
 
 == Changelog ==
+
+= 1.2.12 - 2026-12-11 =
+* Added support for WordPress 7.2
 
 = 1.2.11 - 2026-12-07 =
 * Fixed Accept all granting every Google Consent Mode parameter when its category is disabled

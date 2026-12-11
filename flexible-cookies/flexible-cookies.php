@@ -3,7 +3,7 @@
  * Plugin Name: Flexible Cookies
  * Plugin URI: https://www.wpdesk.net/sk/flexible-cookies-plugin/
  * Description: Plugin for managing cookies
- * Version: 1.2.11
+ * Version: 1.2.12
  * Author: WP Desk
  * Author URI: https://www.wpdesk.net/sk/flexible-cookies-author/
  * License: GPL v2 or later
@@ -11,7 +11,7 @@
  * Text Domain: flexible-cookies
  * Domain Path: /lang/
  * Requires at least: 6.4
- * Tested up to: 7.1
+ * Tested up to: 7.2
  * WC requires at least: 11.0
  * WC tested up to: 11.4
  * Requires PHP: 7.4
@@ -34,7 +34,7 @@ use WPDesk\FlexibleCookies\Plugin;
 defined( 'ABSPATH' ) || exit;
 
 /* THESE TWO VARIABLES CAN BE CHANGED AUTOMATICALLY */
-$plugin_version = '1.2.11';
+$plugin_version = '1.2.12';
 
 $plugin_name        = 'Flexible Cookies';
 $plugin_class_name  = Plugin::class;
